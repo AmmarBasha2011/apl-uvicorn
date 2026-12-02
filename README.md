@@ -24,7 +24,7 @@ pip install uvicorn
 
 ## الكلمات اللي بتضيفها
 
-**215 عنصراً عربياً** (الدوال: 199، الثوابت: 16).
+**213 عنصراً عربياً** (الدوال: 197، الثوابت: 16).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -104,10 +104,8 @@ pip install uvicorn
 | `يوفيكورن_بروتوكولس_ويبسوكيتس_وسبروتو_يمبل_WS_بروتوكول_كونيكتيون_لوست` | `uvicorn.protocols.websockets.wsproto_impl.WSProtocol.connection_lost` | دالة |
 | `يوفيكورن_بروتوكولس_ويبسوكيتس_وسبروتو_يمبل_WS_بروتوكول_كونيكتيون_ماد` | `uvicorn.protocols.websockets.wsproto_impl.WSProtocol.connection_made` | دالة |
 | `يوفيكورن_بروتوكولس_ويبسوكيتس_وسبروتو_يمبل_WS_بروتوكول_هاندل_أغلق` | `uvicorn.protocols.websockets.wsproto_impl.WSProtocol.handle_close` | دالة |
-| `يوفيكورن_بروتوكولس_ويبسوكيتس_وسبروتو_يمبل_WS_بروتوكول_هاندل_بايتات` | `uvicorn.protocols.websockets.wsproto_impl.WSProtocol.handle_bytes` | دالة |
 | `يوفيكورن_بروتوكولس_ويبسوكيتس_وسبروتو_يمبل_WS_بروتوكول_هاندل_بينج` | `uvicorn.protocols.websockets.wsproto_impl.WSProtocol.handle_ping` | دالة |
 | `يوفيكورن_بروتوكولس_ويبسوكيتس_وسبروتو_يمبل_WS_بروتوكول_هاندل_كونيكت` | `uvicorn.protocols.websockets.wsproto_impl.WSProtocol.handle_connect` | دالة |
-| `يوفيكورن_بروتوكولس_ويبسوكيتس_وسبروتو_يمبل_WS_بروتوكول_هاندل_نص` | `uvicorn.protocols.websockets.wsproto_impl.WSProtocol.handle_text` | دالة |
 | `يوفيكورن_بروتوكولس_ويبسوكيتس_وسبروتو_يمبل_WS_بروتوكول_هاندل_يفينتس` | `uvicorn.protocols.websockets.wsproto_impl.WSProtocol.handle_events` | دالة |
 | `يوفيكورن_بروتوكولس_ويبسوكيتس_وسبروتو_يمبل_WS_بروتوكول_يوف_ريسيفيد` | `uvicorn.protocols.websockets.wsproto_impl.WSProtocol.eof_received` | دالة |
 | `يوفيكورن_بروتوكولس_ويبسوكيتس_ويبسوكيتس_سانسيو_يمبل_ويب_سوكيتس_سانس_IO_بروتوكول` | `uvicorn.protocols.websockets.websockets_sansio_impl.WebSocketsSansIOProtocol` | دالة |
